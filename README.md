@@ -20,6 +20,8 @@
 - I love creating art (both digitally and physically)
   
 - I am obsessed with animals.
+  
+- Born and raised in South Africa.
 
 ## 🤝 Connect with me:
 <p align="left">
