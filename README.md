@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Chrissie</h1>
-<h3 align="center">A Passionate Full Stack Software Developer from USA</h3>
+<h3 align="center">A Passionate Full Stack Software Developer from the USA</h3>
 
 ## 💬 About me: 
 
