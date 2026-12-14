@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Chrissie</h1>
-<h3 align="center">A Passionate Full Stack Software Developer from South Africa</h3>
+<h3 align="center">A Passionate Full Stack Software Developer from USA</h3>
 
 ## 💬 About me: 
 
@@ -19,7 +19,7 @@
   
 - I love creating art (both digitally and physically)
   
-- I am obsessed with animals especially spiders.
+- I am obsessed with animals.
 
 ## 🤝 Connect with me:
 <p align="left">
